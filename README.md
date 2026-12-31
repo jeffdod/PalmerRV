@@ -3,7 +3,7 @@ The Greek base text by Edwin Palmer, 1882, which lies behind the Revised Version
 
 The Greek text is from _Η ΚΑΙΝΗ ΔΙΑΘΗΚΗ: The Greek New Testament with the Readings Adopted by the Revisers of the Authorised Version and with References in the Margin to Parallel Passages of the Old and the New Testament_, Oxford at the Clarendon Press, 1882.
 
-This work is licensed under the Creative Commons 1.0 Universal license (CC0 1.0). Giving credit for the work is appreciated but entirely optional.
+This work is licensed under the Creative Commons 1.0 Universal license (CC0 1.0). You may use it freely for commercial or non-commercial purposes without prior permission. Giving credit for the work is appreciated but optional.
 
 ## Main text features
 
