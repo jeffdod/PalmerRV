@@ -41,3 +41,13 @@ Finally, notice the "om." notation in this note:
 05:31 ἐρρέθη δὲ {οτι ¦ WH om.} ὅτι Ὃς ἂν ἀπολύσῃ τὴν γυναῖκα αὐτοῦ, δότω αὐτῇ ἀποστάσιον·
 
 In this case, the "om." notation indicates that Westcott-Hort _omits_ the given stretch of Palmer base text.
+
+## Folders
+
+* `Unicode/`: corrected text in Unicode (NFC), with no Strong's numbers, parsing codes or notes.
+* `CCAT/`: corrected text in CCAT Beta Code, with Strong's numbers and parsing codes.
+* `Variants/`: the same as `CCAT/`, plus the Westcott-Hort notes.
+
+In `Variants/` a note has the form `{lemma | WH reading}` and appears before the base text it applies to. The Greek in notes is also in Beta Code. The `|` separator stands alone between spaces, unlike the Beta Code iota subscript, which is attached to its vowel. Words in notes have no Strong's numbers or parsing codes.
+
+The sections above describe the files in the top-level directory, which do not yet include the corrections.
