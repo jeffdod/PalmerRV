@@ -51,7 +51,7 @@ A "WH" label in square brackets, with no text, means Westcott-Hort has the same 
 These are places where Palmer's printed edition appears to be in error. Page numbers are PDF page numbers.
 
 | Reference | PDF page | Palmer prints | Should read | Note |
-|---|---|---|---|---|---|
+|---|---|---|---|---|
 | Matthew 16:1 | 49 | Σὰδδουκαῖοι | Σαδδουκαῖοι | Incorrect accent on the first syllable. |
 | Mark 3:21 | 92 | παρ | παρ’ | Apostrophe missing after an elided word. |
 | Mark 7:33 | 105 | ἥψατο. | ἥψατο | The period appearing after the word is in error. |
