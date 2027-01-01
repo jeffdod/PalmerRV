@@ -1,5 +1,5 @@
 # PalmerRV
-The Greek base text by Edwin Palmer, 1882, which lies behind the Revised Version New Testament of 1881, with notes showing deviations from Westcott-Hort.
+The Greek base text by Edwin Palmer, 1882, which lies behind the Revised Version New Testament of 1881 (and the American Standard Version of 1901), with notes showing deviations from Westcott-Hort. 
 
 The Greek text is from _Η ΚΑΙΝΗ ΔΙΑΘΗΚΗ: The Greek New Testament with the Readings Adopted by the Revisers of the Authorised Version and with References in the Margin to Parallel Passages of the Old and the New Testament_, Oxford at the Clarendon Press, 1882.
 
