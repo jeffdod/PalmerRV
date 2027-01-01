@@ -48,7 +48,7 @@ A "WH" label in square brackets, with no text, means Westcott-Hort has the same 
 
 ## Errata in the printed edition
 
-These are places where Palmer's printed edition appears to be in error. The text files in this repository have the reading in the "Should read" column, including where the error is marked only "Possible". Page numbers are PDF page numbers.
+These are places where Palmer's printed edition appears to be in error. Page numbers are PDF page numbers.
 
 | Reference | PDF page | Palmer prints | Should read | Status | Note |
 |---|---|---|---|---|---|
