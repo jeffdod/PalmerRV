@@ -63,7 +63,6 @@ These are places where Palmer's printed edition appears to be in error. Page num
 | Acts 26:1 | 339 | Παύλον | Παῦλον | Confirmed | Acute where a circumflex is expected. |
 | 1 Corinthians 7:24 | 385 | μένετω | μενέτω | Confirmed | Accent on the wrong syllable. |
 | 2 Corinthians 2:1 | 405 | δε | δὲ | Possible | Grave accent missing. |
-| Philippians 4:17 | 446 | οὐκ | οὐχ | Confirmed | Expected οὐχ before the rough breathing of ὅτι. |
 | 1 Thessalonians 1:9 | 454 | ζώντι | ζῶντι | Confirmed | Acute where a circumflex is expected. |
 | 2 Peter 2:13 | 519 | ἀδικούμενοί | ἀδικούμενοι | Possible | Second accent with no enclitic following. |
 | Revelation 11:9 | 551 | τεθῇναι | τεθῆναι | Confirmed | Appears to have an iota subscript under the η of τεθῆναι. |
